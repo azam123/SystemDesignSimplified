@@ -1,6 +1,6 @@
 # 🧠 System Design Cheatsheet (Explained for Everyone)
 
-**By Mohammad Azam**\
+**By Mohammad Azam**
 
 
 ---
